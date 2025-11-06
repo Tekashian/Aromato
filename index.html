@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kawiarnia Aromato - Najlepsza kawa w mieście">
+    <title>Kawiarnia Aromato - Twoje miejsce na kawę</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-coffee"></i>
+                    <span>Aromato</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">O Nas</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax -->
+    <section class="hero parallax-section" id="home">
+        <div class="parallax-bg" data-speed="0.5"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Witaj w Aromato</h1>
+            <p class="hero-subtitle fade-in delay-1">Gdzie każda filiżanka to wyjątkowe doświadczenie</p>
+            <a href="#menu" class="btn btn-primary fade-in delay-2">Zobacz Menu</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <span class="section-label">Nasza Historia</span>
+                    <h2 class="section-title">O Kawiarni Aromato</h2>
+                    <p>Jesteśmy pasjonatami kawy, którzy od ponad 10 lat tworzą wyjątkowe doświadczenia kawowe. Każdego dnia dbamy o to, aby nasze ziarna pochodziły z najlepszych plantacji świata.</p>
+                    <p>Nasza kawiarnia to miejsce, gdzie tradycja spotyka się z nowoczesnością. Wierzymy, że kawa to coś więcej niż napój - to rytuał, pasja i sztuka.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Najwyższa Jakość</h4>
+                                <p>Ziarna z certyfikowanych plantacji</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Pasja i Doświadczenie</h4>
+                                <p>Ponad 10 lat na rynku</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Ekologiczne Podejście</h4>
+                                <p>Dbamy o środowisko</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal delay-1">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=800&fit=crop" alt="Kawiarnia wnętrze">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider -->
+    <div class="parallax-divider" data-speed="0.3">
+        <div class="parallax-content">
+            <i class="fas fa-coffee"></i>
+            <h3>"Kawa to język sam w sobie"</h3>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Nasze Napoje</span>
+                <h2 class="section-title">Menu Kawowe</h2>
+                <p class="section-description">Odkryj nasze autorskie kompozycje kawowe</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item reveal">
+                    <div class="menu-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Espresso</h3>
+                    <p>Klasyczne, intensywne espresso z włoskich ziaren</p>
+                    <span class="price">12 zł</span>
+                </div>
+                <div class="menu-item reveal delay-1">
+                    <div class="menu-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Cappuccino</h3>
+                    <p>Aksamitna pianka na aromatycznej kawie</p>
+                    <span class="price">15 zł</span>
+                </div>
+                <div class="menu-item reveal delay-2">
+                    <div class="menu-icon">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <h3>Latte</h3>
+                    <p>Delikatna kawa z mlekiem i piękną latte art</p>
+                    <span class="price">16 zł</span>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>Flat White</h3>
+                    <p>Australijska klasyka - mocna kawa z mikropianką</p>
+                    <span class="price">17 zł</span>
+                </div>
+                <div class="menu-item reveal delay-1">
+                    <div class="menu-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <h3>Affogato</h3>
+                    <p>Espresso z lodami waniliowymi</p>
+                    <span class="price">18 zł</span>
+                </div>
+                <div class="menu-item reveal delay-2">
+                    <div class="menu-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3>Cold Brew</h3>
+                    <p>Kawa z zimnego zaparzu - orzeźwiająca i delikatna</p>
+                    <span class="price">16 zł</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section with Parallax -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Nasze Wnętrze</span>
+                <h2 class="section-title">Galeria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&h=300&fit=crop" alt="Kawa latte">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal delay-1" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=300&fit=crop" alt="Ziarna kawy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal delay-2" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" alt="Espresso">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=300&fit=crop" alt="Wnętrze kawiarni">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal delay-1" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=300&fit=crop" alt="Barista">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item reveal delay-2" data-parallax="true">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=300&fit=crop" alt="Cappuccino">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <span class="section-label">Skontaktuj się</span>
+                    <h2 class="section-title">Odwiedź Nas</h2>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adres</h4>
+                                <p>ul. Kawowa 42, 00-001 Warszawa</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+48 123 456 789</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>kontakt@aromato.pl</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Godziny Otwarcia</h4>
+                                <p>Pn-Pt: 7:00 - 20:00</p>
+                                <p>Sob-Ndz: 9:00 - 21:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form reveal delay-1">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Twoje Imię" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Twój Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Wiadomość" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Wyślij Wiadomość</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <span>Aromato</span>
+                </div>
+                <p>&copy; 2025 Kawiarnia Aromato. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
